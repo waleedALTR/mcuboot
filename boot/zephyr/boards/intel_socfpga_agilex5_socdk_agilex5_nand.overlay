@@ -1,0 +1,9 @@
+/*
+ * Copyright The Zephyr Project Contributors
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/* Serial recovery only: TF-A and the application keep uart0 at 115200 */
+&uart0 {
+	current-speed = <921600>;
+};
