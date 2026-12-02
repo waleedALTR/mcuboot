@@ -52,7 +52,7 @@ BOOT_LOG_MODULE_DECLARE(mcuboot);
 #endif
 
 #ifdef MCUBOOT_SERIAL
-static FIH_DECLARE(image_data_in_ram, FIH_FAILURE);
+static FIH_DECLARE(image_data_in_ram, FIH_NEGATIVE_VALUE);
 #endif
 
 /**
