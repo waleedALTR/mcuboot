@@ -1,0 +1,12 @@
+/*
+ * Copyright (c) 2026 Altera Corporation
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/* MCUboot runs from mem0, where BL31 enters BL33, not from the image RAM */
+/ {
+	chosen {
+		zephyr,sram = &mem0;
+	};
+};
